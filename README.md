@@ -1,6 +1,12 @@
 # AIGI-26
 AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators
 
+<p align="center">
+  <a href="https://arxiv.org/pdf/2611.30236"><img src="https://img.shields.io/badge/ArXiv-B31B1B?logo=arxiv&logoColor=white" alt="ArXiv"></a>
+  <a href="https://github.com/Dingding250/AIGI-26"><img src="https://img.shields.io/badge/Code-7F52FF?logo=github&logoColor=white" alt="Code"></a>
+  <a href="https://huggingface.co/datasets/Kingsun250/AIGI-26"><img src="https://img.shields.io/badge/Model-369c2b?logo=huggingface" alt="Model"></a>
+  <a href="https://huggingface.co/datasets/Kingsun250/AIGI-26"><img src="https://img.shields.io/badge/Dataset-007ACC?logo=huggingface" alt="Dataset"></a>
+</p>
 
 ## 📊 Overview
 
