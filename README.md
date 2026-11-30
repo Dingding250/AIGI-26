@@ -38,40 +38,52 @@ AIGI-26/
 ```
 
 
-## Generator index
+### Local generation
 
-The first column matches the directory names under `test/`. **Images per class** gives the count in each of the two folders. For example, 4,750 means 4,750 real images and 4,750 generated images.
+Images from these 15 generators were produced locally using the linked Hugging Face checkpoints.
 
-For hosted models, the generator name links to the provider's documentation. The resource labels distinguish model weights from SDKs, example images, and independent benchmarks.
-
-| Test directory | Images per class | GitHub | 🤗 Hugging Face |
+| Test directory | Test images per class | Model resource (Table S1) | GitHub project |
 | --- | ---: | --- | --- |
-| `Boogu-Image-0.1-Turbo` | 4,750 | [Repository](https://github.com/boogu-project/Boogu-Image) | [Model weights](https://huggingface.co/Boogu/Boogu-Image-0.1-Turbo) |
-| `ERNIE-Image` | 4,750 | [Repository](https://github.com/baidu/ERNIE-Image) | [Model weights](https://huggingface.co/baidu/ERNIE-Image) |
-| `FLUX2-Klein` | 4,750 | [Repository](https://github.com/black-forest-labs/flux2) | [4B weights](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) |
-| [`Gemini-2.0-Flash`](https://developers.googleblog.com/generate-images-gemini-2-0-flash-preview/) | 4,104 | [Python SDK](https://github.com/googleapis/python-genai) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Gemini-2.0-Flash.tar.gz) |
-| `GLM-Image` | 4,750 | [Repository](https://github.com/zai-org/GLM-Image) | [Model weights](https://huggingface.co/zai-org/GLM-Image) |
-| [`GPT-Image-1.5`](https://developers.openai.com/api/docs/models/gpt-image-1.5) | 4,104 | [Python SDK](https://github.com/openai/openai-python/blob/main/src/openai/resources/images.py) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/GPT-Image-1.5.tar.gz) |
-| [`GPT-Image-2`](https://developers.openai.com/api/docs/models/gpt-image-2) | 4,750 | [Python SDK](https://github.com/openai/openai-python/blob/main/src/openai/resources/images.py) | [Rapidata benchmark](https://huggingface.co/datasets/Rapidata/text-to-image-human-feedback-benchmark) |
-| `HiDream-O1-Image` | 4,750 | [Repository](https://github.com/HiDream-ai/HiDream-O1-Image) | [Model weights](https://huggingface.co/HiDream-ai/HiDream-O1-Image) |
-| `HunyuanImage-3.0` | 4,750 | [Repository](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) | [Model weights](https://huggingface.co/tencent/HunyuanImage-3.0) |
-| [`Imagen-4-Ultra`](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/4-0-generate) | 4,104 | [Python SDK](https://github.com/googleapis/python-genai) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/imagen-4-ultra.tar.gz) |
-| `Janus-Pro` | 4,750 | [Repository](https://github.com/deepseek-ai/Janus) | [7B weights](https://huggingface.co/deepseek-ai/Janus-Pro-7B) |
-| `Krea-2-Turbo` | 4,750 | [Repository](https://github.com/krea-ai/krea-2) | [Model weights](https://huggingface.co/krea/Krea-2-Turbo) |
-| `LongCat-Image` | 4,750 | [Repository](https://github.com/meituan-longcat/LongCat-Image) | [Model weights](https://huggingface.co/meituan-longcat/LongCat-Image) |
-| `Lumina-Image-2.0` | 4,750 | [Repository](https://github.com/Alpha-VLLM/Lumina-Image-2.0) | [Model weights](https://huggingface.co/Alpha-VLLM/Lumina-Image-2.0) |
-| `Mage-Flow-Turbo` | 4,750 | [Repository](https://github.com/microsoft/Mage) | [Model weights](https://huggingface.co/microsoft/Mage-Flow-Turbo) |
-| [`Midjourney-V7`](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) | 4,750 | [Community prompts](https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts) | [Treasure benchmark](https://huggingface.co/datasets/ThreeLiu/Treasure) |
-| [`Nano-Banana-2`](https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/) | 4,104 | [Python SDK](https://github.com/googleapis/python-genai) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Nano-Banana-2.tar.gz) |
-| [`Nano-Banana-Pro`](https://blog.google/innovation-and-ai/products/nano-banana-pro/) | 4,750 | [Python SDK](https://github.com/googleapis/python-genai) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Nano-Banana-Pro.tar.gz) |
-| `OmniGen2` | 4,750 | [Repository](https://github.com/VectorSpaceLab/OmniGen2) | [Model weights](https://huggingface.co/OmniGen2/OmniGen2) |
-| [`Qwen-Image-3.0`](https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference) | 4,750 | [Qwen-Image family](https://github.com/QwenLM/Qwen-Image) | [Rapidata benchmark](https://huggingface.co/datasets/Rapidata/text-to-image-human-feedback-benchmark) |
-| `SANA-1.5` | 4,750 | [Repository](https://github.com/NVlabs/Sana) | [4.8B weights](https://huggingface.co/Efficient-Large-Model/SANA1.5_4.8B_1024px) |
-| `SD-3.5-Large` | 4,750 | [Repository](https://github.com/Stability-AI/sd3.5) | [Model weights](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) |
-| [`Seedream-4.0`](https://seed.bytedance.com/en/seedream4_0/) | 4,750 | [API example](https://github.com/bytedance/agentkit-samples/blob/main/skills/byted-seedream-image-generate/SKILL.md) | [Technical report](https://huggingface.co/papers/2509.20427) |
-| [`Seedream-4.5`](https://seed.bytedance.com/en/seedream4_5) | 4,104 | [API example](https://github.com/bytedance/agentkit-samples/blob/main/skills/byted-seedream-image-generate/SKILL.md) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Seedream-4.5.tar.gz) |
-| `SeFi-Image-Turbo` | 4,750 | [Repository](https://github.com/jmliu206/SeFi-Image) | [5B Turbo weights](https://huggingface.co/SeFi-Image/SeFi-Image-5B-turbo) |
-| `Z-Image-Turbo` | 4,750 | [Repository](https://github.com/Tongyi-MAI/Z-Image) | [Model weights](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
+| `SANA-1.5` | 4,750 | [Efficient-Large-Model / SANA1.5-4.8B](https://huggingface.co/Efficient-Large-Model/SANA1.5_4.8B_1024px_diffusers) | [Repository](https://github.com/NVlabs/Sana) |
+| `Janus-Pro` | 4,750 | [deepseek-ai / Janus-Pro-7B](https://huggingface.co/deepseek-ai/Janus-Pro-7B) | [Repository](https://github.com/deepseek-ai/Janus) |
+| `Lumina-Image-2.0` | 4,750 | [Alpha-VLLM / Lumina-Image-2.0](https://huggingface.co/Alpha-VLLM/Lumina-Image-2.0) | [Repository](https://github.com/Alpha-VLLM/Lumina-Image-2.0) |
+| `SD-3.5-Large` | 4,750 | [stabilityai / stable-diffusion-3.5-large](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | [Repository](https://github.com/Stability-AI/sd3.5) |
+| `OmniGen2` | 4,750 | [OmniGen2 / OmniGen2](https://huggingface.co/OmniGen2/OmniGen2) | [Repository](https://github.com/VectorSpaceLab/OmniGen2) |
+| `LongCat-Image` | 4,750 | [meituan-longcat / LongCat-Image](https://huggingface.co/meituan-longcat/LongCat-Image) | [Repository](https://github.com/meituan-longcat/LongCat-Image) |
+| `Z-Image-Turbo` | 4,750 | [Tongyi-MAI / Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) | [Repository](https://github.com/Tongyi-MAI/Z-Image) |
+| `Mage-Flow-Turbo` | 4,750 | [microsoft / Mage-Flow-Turbo](https://huggingface.co/microsoft/Mage-Flow-Turbo) | [Repository](https://github.com/microsoft/Mage) |
+| `GLM-Image` | 4,750 | [zai-org / GLM-Image](https://huggingface.co/zai-org/GLM-Image) | [Repository](https://github.com/zai-org/GLM-Image) |
+| `Boogu-Image-0.1-Turbo` | 4,750 | [Boogu / Boogu-Image-0.1-Turbo](https://huggingface.co/Boogu/Boogu-Image-0.1-Turbo) | [Repository](https://github.com/boogu-project/Boogu-Image) |
+| `FLUX2-Klein` | 4,750 | [black-forest-labs / FLUX.2-klein-4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) | [Repository](https://github.com/black-forest-labs/flux2) |
+| `ERNIE-Image` | 4,750 | [baidu / ERNIE-Image](https://huggingface.co/baidu/ERNIE-Image) | [Repository](https://github.com/baidu/ERNIE-Image) |
+| `HiDream-O1-Image` | 4,750 | [HiDream-ai / HiDream-O1-Image](https://huggingface.co/HiDream-ai/HiDream-O1-Image) | [Repository](https://github.com/HiDream-ai/HiDream-O1-Image) |
+| `Krea-2-Turbo` | 4,750 | [krea / Krea-2-Turbo](https://huggingface.co/krea/Krea-2-Turbo) | [Repository](https://github.com/krea-ai/krea-2) |
+| `SeFi-Image-Turbo` | 4,750 | [SeFi-Image / SeFi-Image-5B-turbo](https://huggingface.co/SeFi-Image/SeFi-Image-5B-turbo) | [Repository](https://github.com/jmliu206/SeFi-Image) |
+
+### API generation
+
+Images from these six generators were obtained through APIs. HunyuanImage-3.0 has public weights, and the collection used its API.
+
+| Test directory | Test images per class | Model resource (Table S1) | GitHub project |
+| --- | ---: | --- | --- |
+| `GPT-Image-2` | 4,750 | [OpenAI / GPT-Image-2](https://developers.openai.com/api/docs/models/gpt-image-2) | — |
+| `Qwen-Image-3.0` | 4,750 | [Alibaba / Qwen image API](https://www.alibabacloud.com/help/en/model-studio/image-model/) | — |
+| `Seedream-4.0` | 4,750 | [ByteDance / Seedream-4.0](https://seed.bytedance.com/en/seedream4_0) | — |
+| `Nano-Banana-Pro` | 4,750 | [Google / Gemini image API](https://ai.google.dev/gemini-api/docs/models) | — |
+| `Midjourney-V7` | 4,750 | [Midjourney / V7](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) | — |
+| `HunyuanImage-3.0` | 4,750 | [Tencent / HunyuanImage-3.0](https://huggingface.co/tencent/HunyuanImage-3.0) | [Repository](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) |
+
+### Images reused from T2I-CoReBench
+
+These five subsets use existing outputs from T2I-CoReBench. The final column links to the corresponding image archive on Hugging Face.
+
+| Test directory | Test images per class | Model resource (Table S1) | 🤗 Source images |
+| --- | ---: | --- | --- |
+| `Seedream-4.5` | 4,104 | [ByteDance / Seedream-4.5](https://seed.bytedance.com/en/seedream4_5) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Seedream-4.5.tar.gz) |
+| `GPT-Image-1.5` | 4,104 | [OpenAI / GPT-Image-1.5](https://developers.openai.com/api/reference/resources/images/methods/generate) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/GPT-Image-1.5.tar.gz) |
+| `Imagen-4-Ultra` | 4,104 | [Google / Imagen 4 Ultra](https://ai.google.dev/gemini-api/docs/models/imagen) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/imagen-4-ultra.tar.gz) |
+| `Gemini-2.0-Flash` | 4,104 | [Google / Gemini image API](https://ai.google.dev/gemini-api/docs/models) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Gemini-2.0-Flash.tar.gz) |
+| `Nano-Banana-2` | 4,104 | [Google / Gemini image API](https://ai.google.dev/gemini-api/docs/models) | [CoReBench images](https://huggingface.co/datasets/lioooox/T2I-CoReBench-Images/blob/main/Nano-Banana-2.tar.gz) |
 
 
 ### 📌 MAFDNet
