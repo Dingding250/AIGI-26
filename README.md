@@ -16,6 +16,8 @@ We further propose MAFDNet, which integrates multi-view spatial forensic statist
 <img width="1330" height="749" alt="image" src="https://github.com/user-attachments/assets/dfd7b802-ebc6-47e5-a40f-0e560dd1e9f1" />
 
 ## 📊 Evaluation
+<img width="1456" height="713" alt="image" src="https://github.com/user-attachments/assets/0ee053fc-4c12-4936-a27e-8aaa0194c23a" />
+<img width="1510" height="475" alt="image" src="https://github.com/user-attachments/assets/a650d99c-60c9-40fa-8123-3b1289d99283" />
 <img width="1023" height="798" alt="image" src="https://github.com/user-attachments/assets/6f72e12c-5e3a-481c-ad0b-91d4cc8c2cdf" />
 <img width="1024" height="551" alt="image" src="https://github.com/user-attachments/assets/e93f8ae0-0e72-4fe5-afc2-c26d2313322c" />
 
