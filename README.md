@@ -7,10 +7,7 @@
   <a href="https://huggingface.co/datasets/Kingsun250/AIGI-26"><img src="https://img.shields.io/badge/Dataset-007ACC?logo=huggingface" alt="Dataset"></a>
 </p>
 
-📄
-<img width="1024" height="1287" alt="image" src="https://github.com/user-attachments/assets/29988c2a-6392-4e6c-9e76-39d74c7d0db0" />
-<img width="1024" height="1035" alt="image" src="https://github.com/user-attachments/assets/8dd12d82-9de7-4cc0-9fa4-c25ef116a771" />
-AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.
+📄 AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.
 
 ## 📊 Overview
 
