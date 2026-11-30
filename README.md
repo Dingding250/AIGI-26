@@ -7,6 +7,8 @@
   <a href="https://huggingface.co/datasets/Kingsun250/AIGI-26"><img src="https://img.shields.io/badge/Dataset-007ACC?logo=huggingface" alt="Dataset"></a>
 </p>
 
+📄 AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.
+
 ## 📊 Overview
 
 ### 📦 AIGI-26 Benchmark
@@ -39,3 +41,17 @@ We further propose MAFDNet, which integrates multi-view spatial forensic statist
 [DailyBench](https://dailybench.github.io/).
 
 Huge thanks to the original authors for sharing their excellent work!
+
+## 📝 Citation
+
+```bibtex
+@misc{ding2026aigi26benchmarkaigeneratedimage,
+      title={AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators}, 
+      author={Qishuai Ding and Yifeng Wang and Shichuang Xie and Yanli Ren and Guorui Feng},
+      year={2026},
+      eprint={2611.30236},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.30236}, 
+}
+```
