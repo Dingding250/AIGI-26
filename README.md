@@ -129,5 +129,5 @@ Huge thanks to the original authors for sharing their excellent work!
 }
 ```
 
-## Terms of use
-AIGI-26 is exclusively for scientific research and is prohibited for commercial use. This includes selling or licensing the dataset for a fee, as well as incorporating any part of the dataset into commercial products or services. Users must respect the relevant copyrights and the terms of the original image and model providers. In publications using this dataset, please indicate the source as AIGI-26. Thank you for your cooperation!
+## ⚠️ Terms of use
+AIGI-26 is exclusively for scientific research and is prohibited for commercial use. This includes selling or licensing the dataset for a fee, as well as incorporating any part of the dataset into commercial products or services. Users must respect the relevant copyrights and the terms of the original image and model providers. In publications using this dataset, please indicate the source. Thank you for your cooperation!
