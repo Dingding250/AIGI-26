@@ -121,11 +121,14 @@ Huge thanks to the original authors for sharing their excellent work!
 ## 📝 Citation
 
 ```bibtex
-@article{ding2026aigi,
-  title={AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators},
-  author={Ding, Qishuai and Wang, Yifeng and Xie, Shichuang and Ren, Yanli and Feng, Guorui},
-  journal={arXiv preprint arXiv:2611.30236},
-  year={2026},
+@misc{ding2026aigi26benchmarkaigeneratedimage,
+      title={AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators}, 
+      author={Qishuai Ding and Yifeng Wang and Shichuang Xie and Yanli Ren and Guorui Feng},
+      year={2026},
+      eprint={2611.30236},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.30236}, 
 }
 ```
 
