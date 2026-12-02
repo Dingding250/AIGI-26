@@ -15,11 +15,11 @@ Thank you all for your attention to the AIGI-26 dataset! Starting from December 
 📄 Paper: (AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.)
 
 <p align="center">
-  <a href="https://www.shu.edu.cn/">
+  <a href="">
     <img src="https://github.com/user-attachments/assets/8e7c3f53-08c9-4a8d-9060-f6c1c993fe38" height="80" alt="Shanghai University">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tsinghua.edu.cn/">
+  <a href="">
     <img src="https://github.com/user-attachments/assets/33bdc265-d9cd-4fc2-9171-f08dfe41b818" height="80" alt="Tsinghua University">
   </a>
 </p>
