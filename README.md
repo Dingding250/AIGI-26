@@ -1,6 +1,6 @@
 # AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators
 <p align="center">
-📄 Paper: (AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.)
+📄 Paper: (AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators. )
 </p>
 
 <p align="center">
