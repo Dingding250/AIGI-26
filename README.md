@@ -21,7 +21,8 @@
 </p>
 
 # Attention, please! ⚠️⚠️⚠️ 
-Thank you all for your attention to the AIGI-26 dataset! Starting from December 1, 2026, we will begin uploading the dataset. Due to the large volume of data (over 200G), to avoid incomplete files caused by interrupted downloads, please apply for and download the data after the estimated date of December 8, 2026.
+Thank you all for your attention to the AIGI-26 dataset! Starting from December 1, 2026, we will begin uploading the dataset. Due to the large volume of data (over 200G) and network limitations, to avoid incomplete files caused by interrupted downloads, please apply for and download the data after the expected date of December 10, 2026.
+
 
 ![image](https://cdn-uploads.huggingface.co/production/uploads/691dce63ac1e08c151042dc7/SC6k2JwpKIjzXqKDlIs68.png)
 
