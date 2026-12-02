@@ -7,6 +7,11 @@
   <a href="https://huggingface.co/datasets/Kingsun250/AIGI-26"><img src="https://img.shields.io/badge/Dataset-007ACC?logo=huggingface" alt="Dataset"></a>
 </p>
 
+# Attention, please! ⚠️⚠️⚠️ 
+Thank you all for your attention to the AIGI-26 dataset! Starting from December 1, 2026, we will begin uploading the dataset. Due to the large volume of data (over 200G), to avoid incomplete files caused by interrupted downloads, please apply for and download the data after the estimated date of December 8, 2026.
+
+![image](https://cdn-uploads.huggingface.co/production/uploads/691dce63ac1e08c151042dc7/SC6k2JwpKIjzXqKDlIs68.png)
+
 📄 Paper: (AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.)
 
 ## 📦 AIGI-26 Benchmark
