@@ -14,6 +14,16 @@ Thank you all for your attention to the AIGI-26 dataset! Starting from December 
 
 📄 Paper: (AIGI-26: A Benchmark for AI-Generated Image Detection Across Diverse Modern Generators.)
 
+<p align="center">
+  <a href="https://www.shu.edu.cn/">
+    <img src="./assets/shu.png" height="80" alt="Shanghai University">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tsinghua.edu.cn/">
+    <img src="./assets/tsinghua.png" height="80" alt="Tsinghua University">
+  </a>
+</p>
+
 ## 📦 AIGI-26 Benchmark
 AIGI-26 is a new benchmark for AI-generated image detection, comprising 253,200 real and generated images from 26 open-source and closed-source generators released between 2025 and 2026.
 
