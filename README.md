@@ -123,6 +123,7 @@ We further propose MAFDNet, which integrates multi-view spatial forensic statist
 [AIGIBench](https://github.com/HorizonTEL/AIGIBench). 
 
 **Datastes：**
+[T2I-CoReBench](https://github.com/KlingAIResearch/T2I-CoReBench).
 
 [Treasure](https://github.com/ICTMCG/Fleet).
 
