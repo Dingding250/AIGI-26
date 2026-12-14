@@ -20,11 +20,17 @@
   <a href="https://huggingface.co/datasets/Kingsun250/AIGI-26"><img src="https://img.shields.io/badge/Dataset-007ACC?logo=huggingface" alt="Dataset"></a>
 </p>
 
-# Attention, please! ⚠️⚠️⚠️ 
-Thank you all for your attention to the AIGI-26 dataset! Starting from December 1, 2026, we will begin uploading the dataset. Due to the large volume of data (over 300G) and network limitations, to avoid incomplete files caused by interrupted downloads, please apply for and download the data after the expected date of December 15, 2026.
 
+~~Thank you all for your attention to the AIGI-26 dataset! Starting from December 1, 2026, we will begin uploading the dataset. Due to the large volume of data (over 300G) and network limitations, to avoid incomplete files caused by interrupted downloads, please apply for and download the data after the expected date of December 15, 2026.~~
 
-![image](https://cdn-uploads.huggingface.co/production/uploads/691dce63ac1e08c151042dc7/SC6k2JwpKIjzXqKDlIs68.png)
+~~Due to the network speed limitation, the data is still being uploaded. We will uniformly grant download permission once the entire upload is completed. Please stay tuned!~~
+
+> [!IMPORTANT]
+> 🎉 **Good News: AIGI-26 is now fully available!**
+>
+> All data files have been successfully uploaded and are now available for download. We welcome researchers to use AIGI-26 for evaluation and benchmarking.
+>
+> **Friendly Reminder:** Due to the large dataset size (over 300 GB), we recommend ensuring sufficient storage space and using a download tool that supports resumable downloads.
 
 ## 📦 AIGI-26 Benchmark
 AIGI-26 is a new benchmark for AI-generated image detection, comprising 253,200 real and generated images from 26 open-source and closed-source generators released between 2025 and 2026.
