@@ -32,7 +32,7 @@
 >
 > **Friendly Reminder:** Due to the large dataset size (over 300 GB), we recommend ensuring sufficient storage space and using a download tool that supports resumable downloads.
 >
-> **Contact: ** Due to a busy schedule with work and studies, the various sections of the project are being uploaded and refined gradually. If you have any suggestions or questions, please feel free to contact 932807796@qq.com. Thank you!
+>  **Contact:** Due to a busy schedule with work and studies, the various sections of the project are being uploaded and refined gradually. If you have any suggestions or questions, please feel free to contact 932807796@qq.com. Thank you!
 
 ## 📦 AIGI-26 Benchmark
 AIGI-26 is a new benchmark for AI-generated image detection, comprising 253,200 real and generated images from 26 open-source and closed-source generators released between 2025 and 2026.
